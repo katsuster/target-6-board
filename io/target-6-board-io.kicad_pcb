@@ -170,7 +170,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -181,8 +181,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/74ed72e2-dcc6-4fff-a28a-798df87fdba5")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -372,7 +380,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D6-A1)")
-			(pinfunction "A1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "78b9223c-e6d3-47f0-9303-44134ef76173")
 		)
@@ -382,7 +390,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(uuid "6fb705cb-5f66-4007-adbe-11b289ea12e8")
 		)
@@ -438,7 +446,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -449,8 +457,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/13e3be62-dcf0-451f-b6d9-46d3ebd82549")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -802,7 +818,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -813,8 +829,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7c641fc6-5bc5-4b1a-8043-d6150198a263")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -987,7 +1011,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -998,7 +1022,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Type A connector"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1009,8 +1033,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "USB*")
 		(path "/e8f45fb1-0226-4e1f-8d85-5e8c6406036b")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "4" "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1373,7 +1405,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D6-A1)")
-			(pinfunction "VBUS")
+			(pinfunction "VBUS_1")
 			(pintype "power_in")
 			(uuid "1de03fd2-93a1-4f2f-9581-7e5d65f8359d")
 		)
@@ -1384,7 +1416,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J14-D--Pad2)")
-			(pinfunction "D-")
+			(pinfunction "D-_2")
 			(pintype "bidirectional+no_connect")
 			(uuid "eb4f6d84-408a-45f0-b9f5-970d2efce025")
 		)
@@ -1395,7 +1427,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J14-D+-Pad3)")
-			(pinfunction "D+")
+			(pinfunction "D+_3")
 			(pintype "bidirectional+no_connect")
 			(uuid "d17a175f-6984-4d3e-84b1-30b791b081b6")
 		)
@@ -1406,7 +1438,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_4")
 			(pintype "power_in")
 			(uuid "47bc441a-2e1d-42bc-b054-292ace2b4774")
 		)
@@ -1417,7 +1449,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Shield")
+			(pinfunction "Shield_5")
 			(pintype "passive")
 			(uuid "c8b3aeda-d86b-4b06-8d64-05edf6e1fdc5")
 		)
@@ -1428,7 +1460,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Shield")
+			(pinfunction "Shield_5")
 			(pintype "passive")
 			(uuid "ac7a12d9-a3af-4be4-b964-5be8ad8c4830")
 		)
@@ -1473,7 +1505,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1484,7 +1516,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1531,8 +1563,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/1c6f406b-db93-419e-b6f8-19d33118ba84")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1694,7 +1734,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "40a83c9f-d222-44df-9c25-45acff3a67c4")
 		)
@@ -1704,7 +1744,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO9")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "751295aa-2557-40a6-a404-20213318dbdc")
 		)
@@ -1714,7 +1754,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TARGET_LED1")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "e89f8662-caa3-474a-9c47-7eb553aa213e")
 		)
@@ -1770,7 +1810,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1781,8 +1821,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/2606d3d4-6bf7-4bd9-a2ba-6e2db5937b01")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1955,7 +2003,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1966,7 +2014,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2013,8 +2061,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/d9845639-a8ff-400b-9dd8-307ab3f4dfdb")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2176,7 +2232,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "75009fbd-9f20-4fd3-b5b7-e489de746307")
 		)
@@ -2186,7 +2242,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO18")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "5e03c60c-5916-4bba-9e02-73ca94634448")
 		)
@@ -2196,7 +2252,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TARGET_LED3")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "2cf161f9-1258-4966-baf2-6ca63cbf7feb")
 		)
@@ -2252,7 +2308,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2263,8 +2319,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/3c10bb61-5906-400f-87cf-5af8a5e19ba8")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2448,7 +2512,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2459,8 +2523,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/ced0064e-9e27-4e8e-8fb7-3008af388089")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2660,7 +2732,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO1")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "06a92fe6-b038-4f63-8954-2d4cd6f87e83")
 		)
@@ -2670,7 +2742,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "1163d198-f602-4686-9f35-ec89e5c11469")
 		)
@@ -2726,7 +2798,7 @@
 				)
 			)
 		)
-		(property "Description" "Bidirectional transient-voltage-suppression diode"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2737,8 +2809,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/95d36f16-6e9b-4ba4-842c-5d0dd8398595")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2928,7 +3008,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D6-A1)")
-			(pinfunction "A1")
+			(pinfunction "A1_1")
 			(pintype "passive")
 			(uuid "b31f9473-7562-487c-a97c-510f8f543084")
 		)
@@ -2938,7 +3018,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A2")
+			(pinfunction "A2_2")
 			(pintype "passive")
 			(uuid "dda3229c-f7e8-484a-ac4b-971377c4538e")
 		)
@@ -2983,7 +3063,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2994,7 +3074,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -3041,8 +3121,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/3359f664-9b04-4659-9acf-24d86f880057")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3204,7 +3292,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "C_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "b40a4a8d-3021-46f1-811d-e9c9893fc90e")
 		)
@@ -3214,7 +3302,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "C_GPIO1")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "49b83eb4-fa71-407b-a024-5ab5a432e25e")
 		)
@@ -3224,7 +3312,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "SWITCH_BUZZER")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "deda34d3-d528-411c-a4a5-31df1b6e538d")
 		)
@@ -3280,7 +3368,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3291,8 +3379,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/4ef6f5c7-ae7a-4b42-a81a-aee49206a547")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3476,7 +3572,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3487,8 +3583,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/8a7924cd-399b-47f8-899b-5ba717073335")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3688,7 +3792,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO7")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "3b6169f8-513d-4e89-9912-fafe56c3ccab")
 		)
@@ -3698,7 +3802,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "05a9a127-3b0a-4563-9a83-d6f1913a6424")
 		)
@@ -3754,7 +3858,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3765,8 +3869,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/43346ee5-6fed-47d3-9145-79eca40981d5")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3966,7 +4078,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO4")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "f83f9eea-8b80-4432-a40d-44a71eba1cf2")
 		)
@@ -3976,7 +4088,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "490e3873-7b79-4a67-84d0-5f3e7d891679")
 		)
@@ -4032,7 +4144,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4043,8 +4155,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/ccce3d8d-bd7b-4d89-a0e9-92c866b24b30")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4396,7 +4516,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4407,8 +4527,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/bde8d882-13ef-4637-9348-5c2b8dd30d2e")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4592,7 +4720,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4603,8 +4731,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/1f7538c9-4d60-4ae7-b1ef-10ecc67c4d48")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4788,7 +4924,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4799,8 +4935,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/e346f85f-8983-4073-8690-60dd4c974c5c")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4973,7 +5117,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -4984,7 +5128,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5031,8 +5175,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/7ce2c394-214a-4e5e-9ebd-02f7f0ceaa6d")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5194,7 +5346,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "C_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "b2e8c795-c5a8-4c39-93aa-14ed1741605a")
 		)
@@ -5204,7 +5356,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "C_GPIO0")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "5c258450-6341-4954-a47b-18855331be94")
 		)
@@ -5214,7 +5366,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "SWITCH_BUTTON")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "3bd369a4-b70a-4d8a-ad61-de649356bd94")
 		)
@@ -5271,7 +5423,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5282,9 +5434,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/e2a80647-e6fb-49d6-8a9e-5cd33d5d08ae")
-		(sheetfile "target-6-board.kicad_sch")
-		(attr exclude_from_pos_files)
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -5345,7 +5505,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5356,7 +5516,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -5403,8 +5563,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/251119f9-11b9-43f4-8124-f2ea5f2d8e00")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5566,7 +5734,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "827a2429-8678-4515-b430-599e36499813")
 		)
@@ -5576,7 +5744,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO19")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "e881e558-bca6-410c-8c8b-6c81da7ea6a2")
 		)
@@ -5586,7 +5754,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TARGET_LED4")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "d3754fcb-bf38-496d-aa29-c949e51bfd02")
 		)
@@ -5642,7 +5810,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -5653,8 +5821,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/479af34d-2d60-42c3-b5b0-4f8d5dfae790")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6006,7 +6182,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -6017,8 +6193,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/2dfad01e-0d9e-4519-a1c7-01eafcaecacd")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6202,7 +6386,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6213,8 +6397,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/d23f1b54-212f-4644-842a-02c9bf28df3f")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6398,7 +6590,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6409,8 +6601,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/ecbd6013-4e8b-4b3a-a09c-b455d6a39f98")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6583,7 +6783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6594,7 +6794,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6641,8 +6841,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/5995d22f-b100-4bc2-9f34-74a8e4f6a21c")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6804,7 +7012,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "a172c4c6-4e0a-46ef-a055-3fcdb2da3053")
 		)
@@ -6814,7 +7022,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO8")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "8be59d54-8ba3-46d0-8b08-36e664a0e52f")
 		)
@@ -6824,7 +7032,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TARGET_LED0")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "e2b63d00-ee71-41a2-ba7f-201bec7bb09b")
 		)
@@ -6880,7 +7088,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -6891,8 +7099,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/3dcf47b0-2eec-46ba-a1f8-41e6d9ca3981")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7065,7 +7281,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7076,7 +7292,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7123,8 +7339,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/8b35ac58-d1bd-4649-a728-f33ff772d377")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7286,7 +7510,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "bd30f440-f8b6-400c-94fb-196ecefb2d14")
 		)
@@ -7296,7 +7520,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO21")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "f1115b01-6547-4101-9d02-d901246304e3")
 		)
@@ -7306,7 +7530,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TARGET_LED5")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "6bf6c031-32ef-44e1-a562-ee777cf111a9")
 		)
@@ -7362,7 +7586,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7373,8 +7597,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/dfe047cb-9115-4c69-890e-af4bfccf3bc8")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7726,7 +7958,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7737,8 +7969,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7ea904a9-ebf4-4f4a-aedd-faa23bd53ac2")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7923,7 +8163,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -7934,9 +8174,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/3c29014e-959b-4fe7-9152-42c830ed9a44")
-		(sheetfile "target-6-board.kicad_sch")
-		(attr exclude_from_pos_files)
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -8019,7 +8267,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -8030,8 +8278,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/a1b975fa-552a-4211-ba43-9701b19d237d")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8383,7 +8639,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -8394,8 +8650,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/6901f564-64cf-499f-bd6a-6c18a84595f3")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8579,7 +8843,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8590,8 +8854,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/ef9da367-89b0-43b5-bf36-2eb650b8411e")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8775,7 +9047,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -8786,8 +9058,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/b7717686-f7c8-4aa1-b4f2-f5c4b7de2cd6")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9139,7 +9419,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9150,8 +9430,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/54de4c9d-6fbd-4898-8e56-ce84ae4eb79f")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9322,7 +9610,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "d7bf05ee-3887-4373-9bcc-c879841f8564")
 		)
@@ -9333,7 +9621,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J3-Pin_2-Pad2)")
-			(pinfunction "Pin_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive+no_connect")
 			(uuid "169ed47e-576d-4ffe-b8f1-04c36f7098da")
 		)
@@ -9344,7 +9632,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO19")
-			(pinfunction "Pin_3")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "351662cc-65e6-49ec-800d-8249e94bfc9c")
 		)
@@ -9355,7 +9643,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO18")
-			(pinfunction "Pin_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "7663d1a9-695f-4d59-903c-be7c58f31fa9")
 		)
@@ -9366,7 +9654,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_5")
+			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "76144daf-ec4f-4718-a5b6-2fa4a3037a13")
 		)
@@ -9377,7 +9665,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO9")
-			(pinfunction "Pin_6")
+			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "174498a5-83eb-4e44-b4be-cb16f96f6aa3")
 		)
@@ -9388,7 +9676,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J3-Pin_7-Pad7)")
-			(pinfunction "Pin_7")
+			(pinfunction "Pin_7_7")
 			(pintype "passive+no_connect")
 			(uuid "64bd9526-5a19-47fa-8c82-59deb1080794")
 		)
@@ -9399,7 +9687,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO20")
-			(pinfunction "Pin_8")
+			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "ede4b083-fcca-43af-8619-26c3cf5199d4")
 		)
@@ -9410,7 +9698,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO21")
-			(pinfunction "Pin_9")
+			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "a958e0a2-52aa-4e72-812d-40fdeb20c365")
 		)
@@ -9421,7 +9709,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_VCC3V3")
-			(pinfunction "Pin_10")
+			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "0111566f-3cdd-496c-961a-3e0410fecc37")
 		)
@@ -9477,7 +9765,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x12, script generated"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -9488,8 +9776,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/aafbd2da-b28b-4f24-b28f-eb512d01c93b")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9660,7 +9956,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "C_GPIO10")
-			(pinfunction "Pin_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "38ccda71-911d-45fc-a7e7-8b2f9d7e2aef")
 		)
@@ -9671,7 +9967,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO1")
-			(pinfunction "Pin_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "238a9f8c-fa22-4c5f-9416-7ccee106acfd")
 		)
@@ -9682,7 +9978,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_3-Pad3)")
-			(pinfunction "Pin_3")
+			(pinfunction "Pin_3_3")
 			(pintype "passive+no_connect")
 			(uuid "b0068d07-da5f-4506-9c84-b26c3292f729")
 		)
@@ -9693,7 +9989,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "dba18712-48b0-41c2-a3af-858483cd619d")
 		)
@@ -9704,7 +10000,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J4-Pin_5-Pad5)")
-			(pinfunction "Pin_5")
+			(pinfunction "Pin_5_5")
 			(pintype "passive+no_connect")
 			(uuid "b146785c-3025-4158-a59b-926dd03240ce")
 		)
@@ -9715,7 +10011,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO10")
-			(pinfunction "Pin_6")
+			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "67faab8b-46be-4fd0-b0b1-33e33d934781")
 		)
@@ -9726,7 +10022,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO8")
-			(pinfunction "Pin_7")
+			(pinfunction "Pin_7_7")
 			(pintype "passive")
 			(uuid "bd47923e-1163-449c-a0b8-fb5ea6dfc53e")
 		)
@@ -9737,7 +10033,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO7")
-			(pinfunction "Pin_8")
+			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "96a5f797-3585-43a8-8332-e3a99548a662")
 		)
@@ -9748,7 +10044,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO6")
-			(pinfunction "Pin_9")
+			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "5366eec9-4002-41fd-8ffc-42ab21fabe45")
 		)
@@ -9759,7 +10055,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO5")
-			(pinfunction "Pin_10")
+			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "a0f55cc9-e1ee-4267-b38e-9ede59dbdaef")
 		)
@@ -9770,7 +10066,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "S0_GPIO4")
-			(pinfunction "Pin_11")
+			(pinfunction "Pin_11_11")
 			(pintype "passive")
 			(uuid "93e383ad-3377-45a0-ae50-46b4e3dfcb39")
 		)
@@ -9781,7 +10077,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_12")
+			(pinfunction "Pin_12_12")
 			(pintype "passive")
 			(uuid "cecad073-6de1-4829-a43b-cdcdb5400771")
 		)
@@ -9838,7 +10134,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9849,9 +10145,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/25df3c21-663d-4524-899a-6bb1cba90741")
-		(sheetfile "target-6-board.kicad_sch")
-		(attr exclude_from_pos_files)
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9934,7 +10238,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -9945,8 +10249,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/26d20469-3171-4f1f-b60e-3ed0cfb92283")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10289,7 +10601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10300,7 +10612,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Power-Only 6P Type-C Receptacle connector"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10311,8 +10623,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/d2d18e25-2151-4adc-80b3-3079064158e5")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "S1" "A12" "B12" "A9" "B9" "A5" "B5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10397,7 +10717,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J16-CC1)")
-			(pinfunction "CC1")
+			(pinfunction "CC1_A5")
 			(pintype "bidirectional")
 			(uuid "5015867b-1d30-43c5-b3f3-73d20530e7c1")
 		)
@@ -10407,7 +10727,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D6-A1)")
-			(pinfunction "VBUS")
+			(pinfunction "VBUS_A9")
 			(pintype "passive")
 			(uuid "f7f40c0a-ad9e-49e0-98eb-d9ab39ded2cd")
 		)
@@ -10417,7 +10737,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_A12")
 			(pintype "passive")
 			(uuid "317edea9-9642-4b93-8dee-6b42ae995ead")
 		)
@@ -10427,7 +10747,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J16-CC2)")
-			(pinfunction "CC2")
+			(pinfunction "CC2_B5")
 			(pintype "bidirectional")
 			(uuid "6774186e-af0d-47d8-800d-c2dbfedef02f")
 		)
@@ -10437,7 +10757,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D6-A1)")
-			(pinfunction "VBUS")
+			(pinfunction "VBUS_B9")
 			(pintype "passive")
 			(uuid "6f0bb3f7-ff64-4fa1-92c3-05572c32578b")
 		)
@@ -10447,7 +10767,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_B12")
 			(pintype "passive")
 			(uuid "5e352ea6-b471-4624-9eeb-a1388f7caa54")
 		)
@@ -10458,7 +10778,7 @@
 			(layers "*.Cu" "*.Mask" "F.Paste")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD")
+			(pinfunction "SHIELD_S1")
 			(pintype "passive")
 			(uuid "8caeab8c-b798-494a-98cc-6e47edb8fb8a")
 		)
@@ -10469,7 +10789,7 @@
 			(layers "*.Cu" "*.Mask" "F.Paste")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD")
+			(pinfunction "SHIELD_S1")
 			(pintype "passive")
 			(uuid "0c551299-7c5e-4fe3-b1f4-2002850952ae")
 		)
@@ -10480,7 +10800,7 @@
 			(layers "*.Cu" "*.Mask" "F.Paste")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD")
+			(pinfunction "SHIELD_S1")
 			(pintype "passive")
 			(uuid "9c83b8ca-0420-42cf-a5ea-b51ae3f05fab")
 		)
@@ -10491,7 +10811,7 @@
 			(layers "*.Cu" "*.Mask" "F.Paste")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "SHIELD")
+			(pinfunction "SHIELD_S1")
 			(pintype "passive")
 			(uuid "b1beacf1-09f8-4e20-9540-15065b475b9a")
 		)
@@ -10536,7 +10856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10547,7 +10867,7 @@
 				)
 			)
 		)
-		(property "Description" "USB Type A connector"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -10558,8 +10878,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "USB*")
 		(path "/d058c173-44b2-486b-9c49-2ece425664a4")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "5" "4" "1" "3" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10922,7 +11250,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D6-A1)")
-			(pinfunction "VBUS")
+			(pinfunction "VBUS_1")
 			(pintype "power_in")
 			(uuid "7580612d-bd07-4209-be86-55700a588db8")
 		)
@@ -10933,7 +11261,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J15-D--Pad2)")
-			(pinfunction "D-")
+			(pinfunction "D-_2")
 			(pintype "bidirectional+no_connect")
 			(uuid "847243b6-bc91-4904-ac8a-d87379dbdd34")
 		)
@@ -10944,7 +11272,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J15-D+-Pad3)")
-			(pinfunction "D+")
+			(pinfunction "D+_3")
 			(pintype "bidirectional+no_connect")
 			(uuid "f4660c5c-a9ee-4cdf-854b-fd78993f5e69")
 		)
@@ -10955,7 +11283,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "GND")
+			(pinfunction "GND_4")
 			(pintype "power_in")
 			(uuid "129f202c-3665-4c6e-ac65-e754c200e4d4")
 		)
@@ -10966,7 +11294,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Shield")
+			(pinfunction "Shield_5")
 			(pintype "passive")
 			(uuid "3cac3289-db6c-42d9-b5be-97752ac3e361")
 		)
@@ -10977,7 +11305,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Shield")
+			(pinfunction "Shield_5")
 			(pintype "passive")
 			(uuid "56505207-64b1-48bf-8294-28ac213f8ca3")
 		)
@@ -11033,7 +11361,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -11044,8 +11372,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/c39985de-b1a7-4ef1-b284-a962ef53bbc4")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11245,7 +11581,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO5")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "faddae10-5fd9-4a7a-a616-09d50e6a74e5")
 		)
@@ -11255,7 +11591,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "31f6b3c1-6e41-4b8d-a560-526163eded0e")
 		)
@@ -11311,7 +11647,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -11322,8 +11658,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/79abd9ed-31de-4373-b888-8bd6b0adef0b")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11496,7 +11840,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138-D.PDF"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11507,7 +11851,7 @@
 				)
 			)
 		)
-		(property "Description" "50V Vds, 0.22A Id, N-Channel MOSFET, SOT-23"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11554,8 +11898,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/fbc50aa1-6e09-43c0-ae57-cc3a43bb3f26")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11717,7 +12069,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_VCC3V3")
-			(pinfunction "G")
+			(pinfunction "G_1")
 			(pintype "input")
 			(uuid "3448abbb-1082-48c2-967b-a66669db662d")
 		)
@@ -11727,7 +12079,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO10")
-			(pinfunction "S")
+			(pinfunction "S_2")
 			(pintype "passive")
 			(uuid "589db9b1-884a-4e80-8b5b-5bff853a9e6d")
 		)
@@ -11737,7 +12089,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "TARGET_LED2")
-			(pinfunction "D")
+			(pinfunction "D_3")
 			(pintype "passive")
 			(uuid "98057111-6ee5-40c3-947f-32afd6564fa4")
 		)
@@ -11793,7 +12145,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11804,8 +12156,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/4cb022fe-d4e2-45d3-b072-ddba54b4d96b")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12158,7 +12518,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12169,9 +12529,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/89c81609-6c49-4f7e-8961-5bb70e375074")
-		(sheetfile "target-6-board.kicad_sch")
-		(attr exclude_from_pos_files)
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -12254,7 +12622,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P4C (6 positions 4 connected)"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -12265,8 +12633,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P4C* RJ13* RJ14*")
 		(path "/1193eb34-6207-4065-a2f0-97d67370af39")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12618,7 +12994,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -12629,8 +13005,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/48385d9f-ee38-40ec-ba96-8e7fe80a2bc8")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12814,7 +13198,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -12825,8 +13209,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/f8c73c3d-8759-4de5-8b72-0d3ec9785227")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13026,7 +13418,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "C_GPIO10")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "50bfa084-210c-4aa7-837f-ed4f0a5d20e6")
 		)
@@ -13036,7 +13428,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "a5970a39-665c-49a9-aefd-64c11d2abcd4")
 		)
@@ -13092,7 +13484,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13103,8 +13495,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/ff86c431-6b1b-4ce0-8565-75d5ce373067")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13288,7 +13688,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13299,8 +13699,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/314893c2-31b3-47e1-9a47-bbabb0ba5ce9")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13484,7 +13892,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -13495,8 +13903,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/4a68cd23-2adc-4043-bec2-6c41083cd98a")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13680,7 +14096,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x12, script generated"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -13691,8 +14107,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/1eb947cf-8eea-4950-8080-ce942ecb41e5")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "11" "12")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13863,7 +14287,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "C_GPIO0")
-			(pinfunction "Pin_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "73d0ccfd-d1db-4456-bae1-a730e19da316")
 		)
@@ -13874,7 +14298,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "C_GPIO1")
-			(pinfunction "Pin_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "552b2d9f-5187-45b3-a91d-adccd1611cd3")
 		)
@@ -13885,7 +14309,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VCC5V0")
-			(pinfunction "Pin_3")
+			(pinfunction "Pin_3_3")
 			(pintype "passive")
 			(uuid "0a4d3b73-e437-45ba-8d4f-aaaea891146c")
 		)
@@ -13896,7 +14320,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive")
 			(uuid "8abd0ee6-017b-4daa-892b-89c5a87e91b7")
 		)
@@ -13907,7 +14331,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VCC5V0")
-			(pinfunction "Pin_5")
+			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "ac5bf825-d5d7-434a-893e-a0b1c2763e92")
 		)
@@ -13918,7 +14342,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "C_GPIO10")
-			(pinfunction "Pin_6")
+			(pinfunction "Pin_6_6")
 			(pintype "passive")
 			(uuid "2a4f8692-e0a2-406f-b0d9-7b4a1458a127")
 		)
@@ -13929,7 +14353,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J2-Pin_7-Pad7)")
-			(pinfunction "Pin_7")
+			(pinfunction "Pin_7_7")
 			(pintype "passive+no_connect")
 			(uuid "ac3f1e8e-6071-4ba8-8dc3-50dfe8f580e2")
 		)
@@ -13940,7 +14364,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "CHIGH_OUT")
-			(pinfunction "Pin_8")
+			(pinfunction "Pin_8_8")
 			(pintype "passive")
 			(uuid "09a35964-6e67-45a3-ba8d-e24640269024")
 		)
@@ -13951,7 +14375,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "CHIGH_IN")
-			(pinfunction "Pin_9")
+			(pinfunction "Pin_9_9")
 			(pintype "passive")
 			(uuid "a3c04552-3130-48da-98d1-598fb76149cb")
 		)
@@ -13962,7 +14386,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "CLOW_OUT")
-			(pinfunction "Pin_10")
+			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "f250c628-8e21-446d-83f2-1fc5a4c94f48")
 		)
@@ -13973,7 +14397,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "CLOW_IN")
-			(pinfunction "Pin_11")
+			(pinfunction "Pin_11_11")
 			(pintype "passive")
 			(uuid "f80264c9-d989-4ad6-8385-5244ac106428")
 		)
@@ -13984,7 +14408,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_12")
+			(pinfunction "Pin_12_12")
 			(pintype "passive")
 			(uuid "c5f1c3be-960d-4550-906c-cab84c7b6f5c")
 		)
@@ -14040,7 +14464,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x10, script generated"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14051,8 +14475,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/cdb795b8-0c72-49ff-b421-7cfa7fec4f03")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14223,7 +14655,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_1")
+			(pinfunction "Pin_1_1")
 			(pintype "passive")
 			(uuid "2fa40ad7-4365-4564-a6ce-b714139efecc")
 		)
@@ -14234,7 +14666,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VCC5V0")
-			(pinfunction "Pin_2")
+			(pinfunction "Pin_2_2")
 			(pintype "passive")
 			(uuid "c396383e-ef5d-4451-96dd-8f507b3eb7ec")
 		)
@@ -14245,7 +14677,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-Pin_3-Pad3)")
-			(pinfunction "Pin_3")
+			(pinfunction "Pin_3_3")
 			(pintype "passive+no_connect")
 			(uuid "dcbc7485-dacb-467b-ab3d-4117a450222d")
 		)
@@ -14256,7 +14688,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-Pin_4-Pad4)")
-			(pinfunction "Pin_4")
+			(pinfunction "Pin_4_4")
 			(pintype "passive+no_connect")
 			(uuid "13399e36-9948-4a98-9cf7-bbf829a93ea5")
 		)
@@ -14267,7 +14699,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "Pin_5")
+			(pinfunction "Pin_5_5")
 			(pintype "passive")
 			(uuid "e25f6a3a-0955-4462-9d6e-327a173983a0")
 		)
@@ -14278,7 +14710,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-Pin_6-Pad6)")
-			(pinfunction "Pin_6")
+			(pinfunction "Pin_6_6")
 			(pintype "passive+no_connect")
 			(uuid "88965eec-be70-4fa0-a5bb-62feb821a178")
 		)
@@ -14289,7 +14721,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-Pin_7-Pad7)")
-			(pinfunction "Pin_7")
+			(pinfunction "Pin_7_7")
 			(pintype "passive+no_connect")
 			(uuid "459c9101-4be5-4da4-8422-cd84957f5446")
 		)
@@ -14300,7 +14732,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-Pin_8-Pad8)")
-			(pinfunction "Pin_8")
+			(pinfunction "Pin_8_8")
 			(pintype "passive+no_connect")
 			(uuid "3b8feec9-437e-4d5b-8014-1b433b0cf744")
 		)
@@ -14311,7 +14743,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-Pin_9-Pad9)")
-			(pinfunction "Pin_9")
+			(pinfunction "Pin_9_9")
 			(pintype "passive+no_connect")
 			(uuid "13564d04-b336-4ff5-899f-461f163d47f6")
 		)
@@ -14322,7 +14754,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "C_VCC3V3")
-			(pinfunction "Pin_10")
+			(pinfunction "Pin_10_10")
 			(pintype "passive")
 			(uuid "5e9400d2-c5b3-4243-bb92-d5e1cdefb042")
 		)
@@ -14378,7 +14810,7 @@
 				)
 			)
 		)
-		(property "Description" "Zener diode"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -14389,8 +14821,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/4172f851-fa4e-4316-b68d-5271ce23099e")
-		(sheetfile "target-6-board.kicad_sch")
+		(sheetname "/")
+		(sheetfile "target-6-board-io.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14590,7 +15030,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "S0_GPIO6")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "03ea0bc2-4c89-453f-aaf6-6a67808b2332")
 		)
@@ -14600,7 +15040,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "64edfae7-7cbc-4cd5-b25e-2c12259cb751")
 		)
