@@ -131,7 +131,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -142,8 +142,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/6a689247-b9e6-4406-beac-fbc56549c619")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -390,7 +398,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -401,9 +409,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/6b940cbc-6d0e-46c3-a7b5-a9d8c52c0788")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
-		(attr exclude_from_pos_files)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -487,7 +503,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -498,9 +514,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/04835e63-2f79-4437-8fa9-98f3fe25a28a")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
-		(attr exclude_from_pos_files)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -572,7 +596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -583,7 +607,7 @@
 				)
 			)
 		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -618,8 +642,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "D*DO?35*")
 		(path "/69ce164f-f7ed-4b64-8785-b4cf8d2720f5")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -882,7 +914,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-K)")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "713a4c5c-02c5-4b44-b476-5383ae8fce70")
 		)
@@ -893,7 +925,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "6a7c13a6-0f5d-44eb-a11f-f71de5007bdf")
 		)
@@ -949,7 +981,7 @@
 				)
 			)
 		)
-		(property "Description" "RJ connector, 6P6C (6 positions 6 connected)"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -960,8 +992,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "6P6C* RJ12* RJ18* RJ25*")
 		(path "/8871332a-265b-441a-bad6-193ba354568e")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "5" "4" "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1310,7 +1350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SC1815.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1321,7 +1361,7 @@
 				)
 			)
 		)
-		(property "Description" "0.15A Ic, 50V Vce, Low Noise Audio NPN Transistor, TO-92"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1332,8 +1372,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO?92*")
 		(path "/6d0a3398-4353-4e1a-b92a-2bad230d05fa")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1458,7 +1506,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "E")
+			(pinfunction "E_1")
 			(pintype "passive")
 			(uuid "b951d200-ee99-4982-8465-f61b102be06d")
 		)
@@ -1469,7 +1517,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Q1-C)")
-			(pinfunction "C")
+			(pinfunction "C_2")
 			(pintype "passive")
 			(uuid "e754a9a5-bffe-41a5-b1dd-daf8dec0c30b")
 		)
@@ -1480,7 +1528,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D1-K)")
-			(pinfunction "B")
+			(pinfunction "B_3")
 			(pintype "input")
 			(uuid "46df7910-a7d2-4269-ac9e-2f33b6ae3d18")
 		)
@@ -1525,7 +1573,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SC1815.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1536,7 +1584,7 @@
 				)
 			)
 		)
-		(property "Description" "0.15A Ic, 50V Vce, Low Noise Audio NPN Transistor, TO-92"
+		(property "Description" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1547,8 +1595,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO?92*")
 		(path "/b52dd186-31de-4dfc-aab2-547cffa7d398")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1673,7 +1729,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "E")
+			(pinfunction "E_1")
 			(pintype "passive")
 			(uuid "f10ae3ab-b352-454c-ae0e-db8b4a2e3e54")
 		)
@@ -1684,7 +1740,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Q2-C)")
-			(pinfunction "C")
+			(pinfunction "C_2")
 			(pintype "passive")
 			(uuid "bcab8d97-03b0-49a7-92d1-ff6f0cd1c572")
 		)
@@ -1695,7 +1751,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D2-K)")
-			(pinfunction "B")
+			(pinfunction "B_3")
 			(pintype "input")
 			(uuid "6d657678-c27c-44bf-b1c3-87e0a2a9288d")
 		)
@@ -1751,7 +1807,7 @@
 				)
 			)
 		)
-		(property "Description" "Buzzer, polarized"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -1762,8 +1818,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "*Buzzer*")
 		(path "/92c48ef0-81b0-4b8b-be08-fee70318385b")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -1850,7 +1914,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "SWITCH_BUZZER")
-			(pinfunction "+")
+			(pinfunction "+_1")
 			(pintype "passive")
 			(uuid "a3055325-9845-4e4c-b6d6-3163889b71f5")
 		)
@@ -1861,7 +1925,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(BZ1--)")
-			(pinfunction "-")
+			(pinfunction "-_2")
 			(pintype "passive")
 			(uuid "463d4442-c18f-465c-9d5f-a5bc06f0af45")
 		)
@@ -1917,7 +1981,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -1928,8 +1992,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/e067da5f-9d06-4fc6-a16d-31379e504a83")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2175,7 +2247,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -2186,8 +2258,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/e3a2a156-d1da-4f0b-9b31-6d4c1ef85c2e")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2433,7 +2513,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2444,8 +2524,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/63be3aab-7e1c-4b0c-8f19-989fd8c1cdcb")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2692,7 +2780,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2703,9 +2791,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/934d3686-8121-4208-a851-7a9fca0a65dc")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
-		(attr exclude_from_pos_files)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2788,7 +2884,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -2799,8 +2895,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/0c1d0dce-80e8-4a97-be1e-d2ca4903ec0b")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3046,7 +3150,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -3057,8 +3161,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/e867c252-9ead-4fd5-b2ed-a5fbffa031b0")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3305,7 +3417,7 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3316,9 +3428,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "MountingHole*")
 		(path "/e309dc94-9ce7-42bf-b63f-f9cbe3ee0c93")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
-		(attr exclude_from_pos_files)
+		(units
+			(unit
+				(name "A")
+				(pins)
+			)
+		)
+		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3401,7 +3521,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3412,8 +3532,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/7d575509-82c9-491f-872b-cee8833faba8")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3648,7 +3776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3659,7 +3787,7 @@
 				)
 			)
 		)
-		(property "Description" "100V 0.15A standard switching diode, DO-35"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -3694,8 +3822,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "D*DO?35*")
 		(path "/ffd44063-00d1-445c-9622-eacefcfe6f1f")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3958,7 +4094,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(D1-K)")
-			(pinfunction "K")
+			(pinfunction "K_1")
 			(pintype "passive")
 			(uuid "a0a63472-7d37-4c4d-baa8-9f3f9e842b36")
 		)
@@ -3969,7 +4105,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "A")
+			(pinfunction "A_2")
 			(pintype "passive")
 			(uuid "238fa81e-b789-4765-a3aa-7cd8bc41088c")
 		)
@@ -4014,7 +4150,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://media.digikey.com/pdf/Data%20Sheets/Toshiba%20PDFs/2SC1815.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4025,7 +4161,7 @@
 				)
 			)
 		)
-		(property "Description" "0.15A Ic, 50V Vce, Low Noise Audio NPN Transistor, TO-92"
+		(property "Description" ""
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -4036,8 +4172,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "TO?92*")
 		(path "/b1157b07-81df-48e1-b9f0-6e3bb0360535")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "2" "1")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4162,7 +4306,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
-			(pinfunction "E")
+			(pinfunction "E_1")
 			(pintype "passive")
 			(uuid "49536db7-16e0-4456-8075-caa4d346d88b")
 		)
@@ -4173,7 +4317,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(BZ1--)")
-			(pinfunction "C")
+			(pinfunction "C_2")
 			(pintype "passive")
 			(uuid "ae31381b-7b52-4960-ac86-e5c0aa359e36")
 		)
@@ -4184,7 +4328,7 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(Q3-B)")
-			(pinfunction "B")
+			(pinfunction "B_3")
 			(pintype "input")
 			(uuid "23b48c1e-2f83-423a-b2c2-454aab52f597")
 		)
@@ -4240,7 +4384,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -4251,8 +4395,16 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/96ed46d6-b565-4f64-bc7b-44b5c6848c6d")
+		(sheetname "/")
 		(sheetfile "target-6-board-ctrl.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4483,6 +4635,166 @@
 		)
 	)
 	(segment
+		(start 72.37 31.77)
+		(end 73.66 31.77)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "1c4801d6-22af-461b-b3c7-9285a89d00b1")
+	)
+	(segment
+		(start 71.12 45.72)
+		(end 71.12 33.02)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "2d4a120b-e72d-447f-8f10-f6244e521a9a")
+	)
+	(segment
+		(start 52.07 41.91)
+		(end 50.8 43.18)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "2f00baac-d678-4357-a2cb-9d6ce3615786")
+	)
+	(segment
+		(start 60.96 45.72)
+		(end 66.04 45.72)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "33c62952-beb7-41df-a581-a5ba766b390c")
+	)
+	(segment
+		(start 54.61 41.91)
+		(end 52.07 41.91)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "587ec48b-ca2f-4ae0-9c2f-cb63f008858b")
+	)
+	(segment
+		(start 55.02 41.5)
+		(end 54.61 41.91)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "817c4d23-7a4e-412a-b642-4e68ba9fbb9d")
+	)
+	(segment
+		(start 50.8 43.18)
+		(end 50.8 45.72)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "8ee64c21-0580-4cf7-89a0-dd8d0b5e7829")
+	)
+	(segment
+		(start 50.8 45.72)
+		(end 55.88 45.72)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "aef05945-bd71-4337-8da6-1b3c9c66c308")
+	)
+	(segment
+		(start 55.02 38.1)
+		(end 55.02 41.5)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "b94747f6-086e-4543-ad40-7488ed480d2f")
+	)
+	(segment
+		(start 71.12 33.02)
+		(end 72.37 31.77)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "c878aa55-4ef2-419a-b7ba-108e6175b4b2")
+	)
+	(segment
+		(start 55.88 45.72)
+		(end 60.96 45.72)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "e3b6e472-d986-4038-8099-a24032321f06")
+	)
+	(segment
+		(start 66.04 45.72)
+		(end 71.12 45.72)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "SWITCH_BUZZER")
+		(uuid "fa41032e-ab4c-427b-a318-10cad3726c20")
+	)
+	(segment
+		(start 74.93 64.77)
+		(end 73.66 66.04)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "0849ae4a-4082-4011-8b70-ee07501a4349")
+	)
+	(segment
+		(start 66.04 55.94)
+		(end 68.52 58.42)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "11b0af9c-a412-4e06-93bd-f4c688a88d50")
+	)
+	(segment
+		(start 73.66 58.42)
+		(end 74.93 59.69)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "2220773a-215b-4245-a107-5e2e92a92b85")
+	)
+	(segment
+		(start 74.93 59.69)
+		(end 74.93 64.77)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "8af4daa8-5adc-46b6-8166-b34fd54137a1")
+	)
+	(segment
+		(start 72.39 58.42)
+		(end 73.66 58.42)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "adcdaf8a-0966-4a4d-bd1b-b4d27da53f6a")
+	)
+	(segment
+		(start 66.04 53.34)
+		(end 66.04 55.94)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "c652f6ef-732e-4771-b25d-12d951601c7f")
+	)
+	(segment
+		(start 73.66 66.04)
+		(end 72.39 66.04)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "e5511050-39c2-4dd8-a955-56d86087cb00")
+	)
+	(segment
+		(start 68.52 58.42)
+		(end 72.39 58.42)
+		(width 0.2)
+		(layer "F.Cu")
+		(net "Net-(Q2-C)")
+		(uuid "f2061f2a-5a10-4f64-b86f-01eb68b154c4")
+	)
+	(segment
 		(start 69.85 66.04)
 		(end 63.5 66.04)
 		(width 0.2)
@@ -4627,70 +4939,6 @@
 		(uuid "ed3456c4-7fa9-47bf-a90f-20da85d3de82")
 	)
 	(segment
-		(start 74.93 64.77)
-		(end 73.66 66.04)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "0849ae4a-4082-4011-8b70-ee07501a4349")
-	)
-	(segment
-		(start 66.04 55.94)
-		(end 68.52 58.42)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "11b0af9c-a412-4e06-93bd-f4c688a88d50")
-	)
-	(segment
-		(start 73.66 58.42)
-		(end 74.93 59.69)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "2220773a-215b-4245-a107-5e2e92a92b85")
-	)
-	(segment
-		(start 74.93 59.69)
-		(end 74.93 64.77)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "8af4daa8-5adc-46b6-8166-b34fd54137a1")
-	)
-	(segment
-		(start 72.39 58.42)
-		(end 73.66 58.42)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "adcdaf8a-0966-4a4d-bd1b-b4d27da53f6a")
-	)
-	(segment
-		(start 66.04 53.34)
-		(end 66.04 55.94)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "c652f6ef-732e-4771-b25d-12d951601c7f")
-	)
-	(segment
-		(start 73.66 66.04)
-		(end 72.39 66.04)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "e5511050-39c2-4dd8-a955-56d86087cb00")
-	)
-	(segment
-		(start 68.52 58.42)
-		(end 72.39 58.42)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "Net-(Q2-C)")
-		(uuid "f2061f2a-5a10-4f64-b86f-01eb68b154c4")
-	)
-	(segment
 		(start 55.88 62.23)
 		(end 64.77 62.23)
 		(width 0.2)
@@ -4777,102 +5025,6 @@
 		(layer "B.Cu")
 		(net "Net-(D1-K)")
 		(uuid "fd5a3220-7244-4987-8ead-6e22815ac627")
-	)
-	(segment
-		(start 72.37 31.77)
-		(end 73.66 31.77)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "1c4801d6-22af-461b-b3c7-9285a89d00b1")
-	)
-	(segment
-		(start 71.12 45.72)
-		(end 71.12 33.02)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "2d4a120b-e72d-447f-8f10-f6244e521a9a")
-	)
-	(segment
-		(start 52.07 41.91)
-		(end 50.8 43.18)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "2f00baac-d678-4357-a2cb-9d6ce3615786")
-	)
-	(segment
-		(start 60.96 45.72)
-		(end 66.04 45.72)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "33c62952-beb7-41df-a581-a5ba766b390c")
-	)
-	(segment
-		(start 54.61 41.91)
-		(end 52.07 41.91)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "587ec48b-ca2f-4ae0-9c2f-cb63f008858b")
-	)
-	(segment
-		(start 55.02 41.5)
-		(end 54.61 41.91)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "817c4d23-7a4e-412a-b642-4e68ba9fbb9d")
-	)
-	(segment
-		(start 50.8 43.18)
-		(end 50.8 45.72)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "8ee64c21-0580-4cf7-89a0-dd8d0b5e7829")
-	)
-	(segment
-		(start 50.8 45.72)
-		(end 55.88 45.72)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "aef05945-bd71-4337-8da6-1b3c9c66c308")
-	)
-	(segment
-		(start 55.02 38.1)
-		(end 55.02 41.5)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "b94747f6-086e-4543-ad40-7488ed480d2f")
-	)
-	(segment
-		(start 71.12 33.02)
-		(end 72.37 31.77)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "c878aa55-4ef2-419a-b7ba-108e6175b4b2")
-	)
-	(segment
-		(start 55.88 45.72)
-		(end 60.96 45.72)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "e3b6e472-d986-4038-8099-a24032321f06")
-	)
-	(segment
-		(start 66.04 45.72)
-		(end 71.12 45.72)
-		(width 0.2)
-		(layer "F.Cu")
-		(net "SWITCH_BUZZER")
-		(uuid "fa41032e-ab4c-427b-a318-10cad3726c20")
 	)
 	(segment
 		(start 77.97 50.8)
